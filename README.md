@@ -1,6 +1,9 @@
 #PROGRAMMING FUNDAMENTALS LAB
+
 **Ezaan Ul Haque**
+
 **K256527**
+
 TASKS:
 * Github repository setup
 * Readme.md initialization
@@ -11,6 +14,8 @@ TASKS:
 * User input
 * Precision control
 * Pull request & Merge
-  [X] Repository created
-  [X] Readme.md initialized
-  [X] Create and Comit C file
+
+
+[X] Repository created
+[X] Readme.md initialized
+[X] Create and Comit C file
